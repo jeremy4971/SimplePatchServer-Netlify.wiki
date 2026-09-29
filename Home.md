@@ -1,6 +1,6 @@
-# Simple Patch Server - Netlify Edition
+# Simple Patch Source - Netlify Edition
 
-The Simple Patch Server (SPS) is a serverless patch server for Jamf Pro administrators.
+The Simple Patch Source (SPS) is a serverless patch source for Jamf Pro administrators.
 
 With the SPS you can host your own software title patch definitions for custom patch policies.
 
